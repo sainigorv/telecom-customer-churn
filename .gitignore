@@ -1,0 +1,10 @@
+.venv/
+.env*
+__pycache__/
+*.xlsx
+*.csv
+!results/comparison.csv
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+data/

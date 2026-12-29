@@ -1,0 +1,33 @@
+{
+  "customers": 7043,
+  "churned": 1869,
+  "missing_total": 11,
+  "training": 5634,
+  "test": 1409,
+  "test_churners": 374,
+  "selected": "Gradient boosting",
+  "average_precision": 0.6642070026116143,
+  "roc_auc": 0.8458097600041334,
+  "accuracy": 0.801277501774308,
+  "precision": 0.6654929577464789,
+  "recall": 0.5053475935828877,
+  "f1": 0.574468085106383,
+  "confusion_matrix": [
+    [
+      940,
+      95
+    ],
+    [
+      185,
+      189
+    ]
+  ],
+  "review_top_20_pct": {
+    "reviewed": 281,
+    "churners_found": 187,
+    "false_positives": 94,
+    "precision": 0.6654804270462633,
+    "recall": 0.5,
+    "lift": 2.5071174377224197
+  }
+}

@@ -1,0 +1,7 @@
+model,mean_ap,sd_ap
+Gradient boosting,0.66948862,0.02475018
+Logistic regression,0.66163640,0.02155521
+Random forest,0.65799761,0.02096019
+AdaBoost,0.65646733,0.01799700
+Decision tree,0.61461519,0.02507133
+Majority,0.26535325,0.00010537
